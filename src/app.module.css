@@ -1,0 +1,71 @@
+.calculator {
+	background-color: #000;
+	color: #fff;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min-content, max-content));
+	grid-template-rows: repeat(auto-fit, minmax(min-content, max-content));
+	grid-template-areas:
+		'info info info info'
+		'clean last-symbol percent division'
+		'seven eight nine multiply'
+		'four five six minus'
+		'one two three plus'
+		'null null comma evenly';
+	gap: 10px;
+	width: 330px;
+	height: auto; /* Автоматическая высота */
+	padding: 10px;
+	font-family: 'Montserrat', sans-serif;
+	font-weight: 100;
+	border-radius: 8px;
+	margin: auto;
+	margin-top: 30px;
+	pointer-events: visible;
+	cursor: pointer;
+	/* position: absolute; */
+	/* z-index: 20; */
+}
+
+.calculator__info {
+	grid-row: 1/2;
+	grid-column: 1/5;
+	height: 150px;
+	text-align: right;
+	align-content: flex-end;
+	font-size: 50px;
+	padding-bottom: 10px;
+	overflow: hidden;
+	padding-right: 10px;
+	grid-area: info;
+}
+
+.calculator__element {
+	width: 70px;
+	height: 70px;
+	background-color: #333333;
+	text-align: center;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 50%;
+	font-size: 30px;
+	cursor: pointer;
+}
+
+.whiteBtn {
+	background-color: #d4d4d2;
+	color: #000;
+}
+
+.orangeBtn {
+	background-color: #ff9500;
+}
+
+.active {
+	background-color: rgba(255, 255, 255, 0.5);
+	transition: background-color 1s;
+}
+
+.result {
+    color: green; 
+}
