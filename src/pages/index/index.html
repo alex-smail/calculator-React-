@@ -1,59 +1,18 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>calculator</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f6f7" />
+    <meta name="description" content="Калькулятор веса и стоимости полимерных пакетов и плёнки." />
+    <title>Полимер — производственный калькулятор</title>
     <link rel="icon" type="image/x-icon" href="./assets/img/favicon.ico" />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="./assets/img/favicon-32x32.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="16x16"
-      href="./assets/img/favicon-16x16.png"
-    />
-    <link href="https://cdn.jsdelivr.net/gh/Alaev-Co/snowflakes/dist/snow.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./sass/index.css" />
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
   </head>
   <body>
-    <div class="container" id="board"></div>
-    <section class="section">
-      <div class="checkbox-block">
-        <div class="checkbox-block__container">
-          <p>ПВД</p>
-          <label class="switch">
-            <input id="toggle-checkbox" type="checkbox" />
-            <span class="slider"></span>
-          </label>
-          <p>ПНД</p>
-        </div>
-
-        <!-- <div class="checkbox-block__container">
-          <img class="img" src="./assets/img/night.png" alt="moon">
-          <label class="switch">
-            <input type="checkbox" />
-            <span class="slider"></span>
-          </label>
-          <img class="img" src="./assets/img/sun.png" alt="sun">
-        </div> -->
-
-        <div class="checkbox-block__calc">
-          <img class="img__calc" src="./assets/img/calc.png" alt="calculator" />
-        </div>
-        <div class="checkbox-block__info">
-          <img class="img__info" src="./assets/img/info.png" alt="info" />
-        </div>
-      </div>
-    </section>
-    <div id="snow-container"></div>
-    <!-- <script src="https://cdn.jsdelivr.net/gh/Alaev-Co/snowflakes/dist/Snow.min.js"></script>
-    <script>
-      new Snow ();
-    </script> -->
+    <div id="app"></div>
+    <script src="./app.js"></script>
   </body>
 </html>
